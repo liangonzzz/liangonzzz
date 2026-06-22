@@ -1,9 +1,10 @@
-<div align="center">
-
+<div align="center"> 
+ 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=7F77DD&height=160&section=header&text=Liangonzzz&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Frontend+Developer+%C2%B7+Angular+%7C+React&descAlignY=48&descSize=16&descColor=ffffff&width=100%)
 
-### Hola, soy Lian González 👋
+<img src="./images/banner.png" alt="Banner Liangonzzz" width="100%" />
 
+### Hola, soy Lian González 👋
 **Frontend Developer especializado en Angular & React · Construyendo de extremo a extremo con Node.js y PostgreSQL**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://linkedin.com/in/liangonzzz)
