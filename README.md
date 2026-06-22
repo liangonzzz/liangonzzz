@@ -1,7 +1,5 @@
 <div align="center"> 
  
-![header](https://capsule-render.vercel.app/api?type=waving&color=7F77DD&height=160&section=header&text=Liangonzzz&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Frontend+Developer+%C2%B7+Angular+%7C+React&descAlignY=48&descSize=16&descColor=ffffff&width=100%)
-
 <img src="./images/banner.png" alt="Banner Liangonzzz" width="100%" />
 
 ### Hola, soy Lian González 👋
